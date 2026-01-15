@@ -1,0 +1,247 @@
+html{
+  scroll-behavior: smooth !important;
+}
+
+#men2,#men3,#men4,#men5{
+  display:none;
+}
+.navbar-brand{
+    font-size:100px;
+}
+.dropdown-toggle{
+    color:white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.divright{
+  /* background-color: white;*/
+   padding-top:20px;
+   color:white;
+}
+a.a1:link, a.a1:visited {
+    color: black;
+    padding:20px;
+    
+
+  }
+a.a1:hover{
+  background-color:white !important;
+    color:rgb(49, 190, 120);
+    border-bottom: 2px solid rgb(49, 190, 120);
+   
+
+}
+a.a2:link, a.a2:visited {
+    color: rgb(49, 190, 120);
+    border: 1px solid rgb(49, 190, 120);;
+     padding: 20px;
+    
+  }
+  a.a2:hover, a.a2:active {
+    background-color: rgb(49, 190, 120) !important;
+    color: white;
+  }
+  a.a4:link, a.a4:visited {
+    color:rgb(49, 190, 120);
+    text-decoration: underline;
+    letter-spacing: 0.125rem;
+    font-weight: bold;
+  }
+  a.a4:hover{
+    color:rgb(7, 160, 7)
+  }
+  a.a5:link, a.a5:visited{
+    color: rgb(49, 190, 120) !important;
+    text-decoration: none;
+  }
+  a.a5:hover{
+    color:rgb(28, 139, 84) !important;
+  }
+a.a6:hover{
+  background-color: rgba(248, 246, 246, 0.993) !important;
+}
+/*a#a7:hover,a#a7:active{
+  background-color:rgb(133, 196, 164) !important;
+  color:white;
+}*/
+a#a8:hover{
+  background-color:rgb(133, 196, 164) !important;
+  color:white;
+}
+/*
+a.a10:hover{
+  background-color: white !important;
+}*/
+.myp{
+  font-family:Arial Unicode MS;
+  font-weight:bold;
+  color: white;
+  }
+  .myp1{
+    font-size:17px;
+    color:rgb(109, 107, 107);
+  }
+.myp2{
+    color:white;
+  }
+  .myp3{
+    font-size:17px;
+    color:white;
+  }
+  .myp4{
+    font-size:13px;
+    color:rgb(180, 170, 170);
+    letter-spacing: 0.125rem;
+    
+  }
+.myh{
+  font-weight: bold;
+  font-size:66px;
+  color: white;
+}
+.myh2,.myh5{
+  font-size:40px;
+  font-weight:bold;
+}
+.myh3{
+  color:rgb(177, 172, 172);
+  font-weight: bold;
+  /*letter-spacing: 0.125rem;*/
+}
+.myh4{
+  font-size:45px;
+  font-weight:bold;
+  color:black;
+  margin-top: 0px;
+}
+.myh5{
+  font-size:45px;
+  color: black;
+  
+}
+.badge{
+  height:20px;
+  opacity:0.8;
+  font-size:13px !important;
+  letter-spacing: 0.125rem;
+  
+}
+#imgdiv{
+  background-image:url('images/business3.jpg');
+  background-size:100% auto;
+	background-repeat:no-repeat;
+	background-position:center;
+  background-attachment:fixed;
+  height:600px;
+  
+}
+#divf,#divf1{
+  height:50px;
+  width:100%;
+  background-color:rgb(49, 190, 120);
+  border-radius:0px;
+  margin:auto;
+  text-align:center;
+  color:white;
+  padding:14px;
+  font-weight:bold;
+  cursor:pointer;
+  font-family:Arial Unicode MS;/*use this style in text where ever you want....its nice....*/
+  letter-spacing: 0.125rem;
+}
+#divf2,#divf1{
+  height:50px;
+  width:50%;
+  margin:0px;
+  margin-top:35px;
+  padding:14px;
+  border-radius:0px;
+  background-color:rgb(49, 190, 120);
+  text-align:center;
+  color:white;
+  font-weight:bold;
+  cursor:pointer;
+  font-family:Arial Unicode MS;
+  letter-spacing: 0.125rem;
+  
+}
+#rr{
+  border-radius:0;
+  height:45px;
+}
+#rr1{
+  border-radius:0;
+  height:50px;
+}
+.arrowdiv1,.arrowdiv2{
+  height:50px;
+  width:50px;
+  /*background-color:bisque;*/
+  float:right;
+  position:absolute;
+  top:15px;
+  right:0px;
+  border:1px rgb(231, 228, 228) solid;
+  cursor: pointer;
+}
+.arrowdiv2{
+  right:50px;
+  border-right:0px;
+}
+.arrowdiv3,.arrowdiv4{
+  height:50px;
+  width:50px;
+  position:absolute;
+  border: 2px solid white;
+  cursor: pointer;
+  bottom:60px;
+  right:1170px;
+
+}
+.arrowdiv3{
+  left:1170px !important;
+  bottom:60px;
+}
+.downarrow,.mainarrow{
+  height:50px;
+  width:50px;
+  border:1px rgb(231, 228, 228) solid;
+  cursor: pointer;
+}
+.mainarrow{
+  right:10px;
+  color:black !important;
+}
+.glyphicon {
+
+margin-top:15px;
+margin-left:15px;
+}
+.divhead{
+  text-align:center;
+  margin:auto;
+}
+#testimonials{
+  background-image:url('images/b6.jpg');
+  height:100%;
+  background-size:100% auto;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  position:relative;
+  overflow:hidden;
+}
+.divcc{
+  float:left;
+  position:relative;
+  width:70%;
+  background-color:rgba(248, 246, 246, 0.993);
+}
+.divcc1{
+  background-color:rgba(248, 246, 246, 0.993);
+  float:left;
+}
+.divcc2,.divcc3,.divcc4{
+  background-color:rgba(248, 246, 246, 0.993);
+  position:absolute;
+  float:left;
+}

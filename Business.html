@@ -1,0 +1,593 @@
+<html>
+    <head>
+        <title>BUSINESS PROJECT</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" type="text/css" href="business.css">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        <script>
+          /*For fading in PROFESSIONAL MEET section*/
+          $(document).ready(function(){
+            $("#men11").click(function(){
+			        $("#men1").fadeIn(500);
+              $("#men2").fadeOut(500);
+              $("#men3").fadeOut(500);
+              $("#men4").fadeOut(500);
+		          });
+            $("#men22").click(function(){
+			        $("#men2").fadeIn(500);
+              $("#men1").fadeOut(500);
+              $("#men3").fadeOut(500);
+              $("#men4").fadeOut(500);
+		          });
+            $("#men33").click(function(){
+			        $("#men3").fadeIn(500);
+              $("#men1").fadeOut(500);
+              $("#men2").fadeOut(500);
+              $("#men4").fadeOut(500);
+		          });
+            $("#men44").click(function(){
+			        $("#men4").fadeIn(500);
+              $("#men1").fadeOut(500);
+              $("#men2").fadeOut(500);
+              $("#men3").fadeOut(500);
+		          });
+            /*$("#down").click(function(){
+              $("#imgdiv").animate({});
+            });*/
+
+            /*For Sliding corusel in TESTIMONIAL section*/
+            $("#right").click(function(){
+              $("#sdiv").animate({right:'80%'});
+            });
+              $("#left").click(function(){
+              $("#sdiv").animate({right:'0%'});
+            });
+            count=0;
+            max=0;
+            $(".arrowdiv4").click(function(){
+              count++;
+              if(count>4){
+                count=0;
+                $("#testdiv").animate({"margin-left":"0px"},"slow");
+              }else{
+                $("#testdiv").animate({"margin-left":"-=700px"},"slow");
+              }
+            });
+            $(".arrowdiv3").click(function(){
+              if(count>0){
+                $("#testdiv").animate({"margin-left":"+=700px"},"slow");
+                count--
+              }else{
+                var max=4*700;
+                $("#testdiv").animate({"margin-left":"-"+max+"px"},"slow");
+                count=4;
+              }
+              
+              
+
+            });
+          })
+        </script>
+    </head>
+    <body>
+      <!--Top nav bar--------------------------------------------------------------------------------->
+        <nav class="navbar navbar-fixed-top" style="background-color: rgb(49, 190, 120);">
+            <div class="container">
+                <ul class="nav navbar-nav" >
+                    <li class="dropdown">
+                    <a id="a8" class="dropdown-toggle" data-toggle="dropdown" href="#" ><b>LANDINGS</b>
+                    <span class="caret"></span></a>
+                      <ul class="dropdown-menu" style="background-color:rgb(49, 190, 120);">
+                        <li><a id="a8" href="#" style="color:white;padding-bottom:9px;">BROWSE ALL</a></li>
+                        <li><a id="a8" href="#" style="color:white;padding-bottom:9px;" >MESSAGE</a></li>
+                        <li><a id="a8" href="#" style="color:white;padding-bottom:9px;" >LAWYER</a></li>
+                        <li><a id="a8" href="#" style="color:white;padding-bottom:9px;">CONTRACTOR</a></li>
+                        <li><a id="a8" href="#" style="color:white;padding-bottom:9px;">BEAUTY</a></li>
+                        <li><a id="a8" href="#" style="color:white;padding-bottom:9px;">RESTAURANT</a></li>
+                      </ul>
+                    </li>
+                    <li class="dropdown" >
+                    <a id="a8" class="dropdown-toggle" data-toggle="dropdown" href="#"><b>DOCUMENTATION</b>
+                    <span class="caret"></span></a>
+                       <ul class="dropdown-menu" style="background-color:rgb(49, 190, 120); color:white;">
+                           <li><a id="a8"  href="#" style="color:white;padding-bottom:9px;">INTRODUCTION</a></li>
+                           <li><a id="a8" href="#" style="color:white;padding-bottom:9px;">BUILD TOOL</a></li>
+                           <li><a id="a8"  href="#" style="color:white;padding-bottom:9px;">CUSTOMIZING</a></li>
+                           <li><a id="a8" href="#" style="color:white;padding-bottom:9px;">COMPONENTS</a></li>
+                           <li><a id="a8" href="#" style="color:white;padding-bottom:9px;">PLUGINS</a></li>
+                       </ul> 
+                    </li>
+                    <li><a id="a8" href="#" style="color:white;;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;"
+                    ><b>BOOKING FORM</b></a></li>
+                  </ul>
+                  <ul class="nav navbar-nav navbar-right">
+                    <div class="divright">CALL US TODAY: 123-456-7890</div>
+                  </ul>
+            </div>
+        </nav>
+         <!--<nav class="navbar navbar-fixed-top">-->
+          <!--Second navbar-------------------------------------------------------------------------->
+            <div class="container" style="height:80px;margin-top:70px;" >
+              
+              <div class="navbar-header">
+                <a class="navbar-brand" href="#" style="color:black;font-size:30px;"><b>PROFI</b></a>
+              </div>
+              <ul class="nav navbar-nav navbar-right">
+                <li><a class="a1" href="#welcome"><b>ABOUT</b></a></li>
+                <li><a class="a1" href="#services"><b>SERVICE</b></a></li>
+                <li><a class="a1" href="#team"><b>TEAM</b></a></li>
+                <li><a class="a1" href="#caseresult"><b>CASE RESULTS</b></a></li>
+                <li><a class="a1" href="#testimonials"><b>TESTIMONIALS</b></a></li>
+                <li><a class="a1" href="#contacts"><b>CONTACTS</b></a></li>
+                <li><a class="a2" href="#"><b>BOOK NOW</b></a></li>
+              </ul>
+
+            </div>
+            <!--</nav>-->
+
+            <!--3rd BOX------------------------------------------------------------------------->
+            <div class="container-fluid" id="imgdiv" style="position:relative;">
+              <div class="container" style="margin-top:100px;">
+                <div class="col-sm-8" style="position:relative;height:400px;">
+                  <p class="myp">PROVIDING SERVICES SINCE 1992</p>
+                  <h1 class="myh">Small</h1>
+                  <h1 class="myh">Business</h1>
+                  <h1 class="myh">Attorney</h1>
+                  <br>
+                  <a class="a10" href="#welcome"><div class="downarrow" id="down" style="position:absolute;bottom:0px;"><span class="glyphicon glyphicon-arrow-down" 
+                  style="font-size:20px;margin-left:13px;color:white;"></span></div></a>
+                </div>
+                <div class="col-sm-4" style="background-color:white;height:400px;padding:30px;">
+                  <h2 class="myh2">Get a Free Consultation</h2>
+                <form >
+                  <div class="form-group">
+                    <input type="text"  class="form-control" placeholder="First name" id="rr">
+                  </div>
+                  <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Mobile phone" id="rr">
+                  </div>
+                  <div class="checkbox">
+                    <label><input type="checkbox"> I've read and agree with the <a href="#" class="a5">Terms & Policy</a></label>
+                  </div>
+                  <div class="form-group">
+                    <a href="#" ><div class="btn" id="divf">GET A CONSULTATION</div></a>
+                  </div>
+                </form>
+                </div>
+              </div>
+              <a href="#"><div class="mainarrow"  style="position:fixed;bottom:0px;right:0px;z-index:100"><span class="glyphicon glyphicon-arrow-up" 
+                style="font-size:20px;margin-left:13px;color:darkgrey;"></span></div></a>
+            </div>
+          
+            <!--4th WELCOME BOX---------------------------------------------------------------------->
+            <div class="container" id="welcome" style="padding-top:80px;">
+              <div class="col-sm-6" style="height:330px;" >
+                <h1 class="myh4"><b>Welcome</b></h1>
+                <h4 class="myh3">Attorney for Businesses, Professionals & Creative People</h4>
+                <p class="myp1">This is a great space to write long text about your company and your services. 
+                  You can use this space to go into a little more detail about your company. 
+                  Talk about your team and what services you provide. Tell your visitors the story 
+                  of how you came up with the idea for your business and what makes you different 
+                  from your competitors. Make your company stand out and show your visitors who you are.</p>
+                  <a href="#"><div class="btn" id="divf1">GET A CONSULTATION</div></a>
+
+              </div>
+              <div class="col-sm-6" style="background-image:url('images/discuss.PNG');height:330px;">
+              </div>
+              </div>
+
+              <!--5th SERVICE BOX----------------------------------------------------------------------------------->
+            <div class="container-fluid" id="services" style="background-color:rgba(248, 246, 246, 0.993);margin-top:100px;">
+              <div class="container" style="margin-top:100px;">
+                <div class="col-sm-12" style="position:relative;">
+                  <h5 class="myh3">AREA OF PRACTICES<br><p class="myh4"><b>Services</b></p></h5>
+                  <div class="arrowdiv1" id="right"><span class="glyphicon glyphicon-triangle-right"></span></div>
+                  <div class="arrowdiv2" id="left"><span class="glyphicon glyphicon-triangle-left"></span></div>
+                </div>
+              </div>
+              <!--<div class="container-fluid" style="background-color:yellow;height:450px;margin-top:25px;">-->
+                <div class="container" style="overflow:hidden;">
+                  <div  class="col-sm-12" id="sdiv" style="height:450px;width:5000px;">
+                    <div class="col-sm-1">
+                      <div class="container" id="box1" style="background-color:white;height:350px;width:100%;padding:40px;">
+                        <img src="images/s1.PNG">
+                        <h1>Business Law</h1>
+                        <p class="myp1">Talk about your team and what services you provide. 
+                          Tell your visitors the story of how you came up with the idea for 
+                          your business.</p><br>
+                          <a href="#" class="a4">LEARN MORE</a>
+                      </div>
+                    </div>
+                    <div class="col-sm-1">
+                      <div class="container" id="box2" style="background-color:white;height:350px;width:100%;padding:40px;">
+                        <img src="images/s2.PNG">
+                        <h1>Entertainment Law </h1>
+                        <p class="myp1">Tell your visitors the story 
+                          of how you came up with the idea for your business and what makes you different 
+                          from your competitors.</p><br>
+                          <a href="#" class="a4">LEARN MORE</a>
+                      </div>
+                    </div>
+                    <div class="col-sm-1">
+                      <div class="container" id="box3" style="background-color:white;height:350px;width:100%;padding:40px;">
+                        <img src="images/s3.PNG">
+                        <h1>Disputes</h1>
+                        <p class="myp1">This is a great space to write long text about your company and your services. 
+                          You can use this space to go into a little more detail about your company.</p><br>
+                          <a href="#" class="a4">LEARN MORE</a>
+                      </div>
+                    </div>
+                    <div class="col-sm-1">
+                      <div class="container" id="box4" style="background-color:white;height:350px;width:100%;padding:40px;">
+                        <img src="images/s1.PNG">
+                        <h1>International Law</h1>
+                        <p class="myp1">This is a great space to write long text about your company and your services. 
+                          You can use this space to go into a little more detail about your company. 
+                          Talk about your team and what services you provide.</p><br>
+                          <a href="#" class="a4">LEARN MORE</a>
+                      </div>
+                    </div>
+                    <div class="col-sm-1">
+                      <div class="container" id="box5" style="background-color:white;height:350px;width:100%;padding:40px;">
+                        <img src="images/s2.PNG">
+                        <h1>Personal Attorney</h1>
+                        <p class="myp1">This is a great space to write long text about your company and your services. 
+                          You can use this space to go into a little more detail about your company.</p><br>
+                          <a href="#" class="a4">LEARN MORE</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+            <!---6th EMERGENCY CALL------------------------------------------------------------------------>
+            <div class="container-fluid" style="background-image:url(business4.jpg);height:300px;background-position:center;background-attachment:fixed;background-repeat: no-repeat;background-size:100% auto;">
+              <div class="container" style="margin-top:50px;color:white;">
+                <div class="col-sm-8">
+                <span class="badge"><p class="myp2">24/7 ATTORNEY LINE IN NYC</p></span>
+                <h1 class="myh5">Do you have an emergency?</h1>
+                </div>
+                <div class="col-sm-5">
+                  <a href="#"><div class="btn" id="divf2">CALL 123-456-7890</div></a>
+                </div>
+              </div>
+            </div>
+            <!--6th PROFESSIONAL MEET----------->
+            <div class="container" id="team" style="margin-top:80px;">
+              <div class="col-sm-12"><h5 class="myh3">PROFESSIONALS</h5><h1 class="myh4">Meet the Team</h1></div>
+            </div>
+            <div class="container" style="margin-top:35px;overflow:hidden;">
+              <div class="container">
+            <div class="divc" style="float:left;width:30%;">
+              <ul class="nav nav-pills nav-stacked">
+              <li><a href="javascript: void(0)" class="a6" style="border-radius:0px;"><div class="media" id="men11">
+                <div class="media-left media-middle">
+                  <img src="images/men11.jpg" class="rounded-circle" style="width:50px;height:50px;border-radius:50%;background-size:100% auto;">
+                </div>
+                <div class="media-body" style="padding:6px;"> 
+                  <h4 class="media-heading" style="margin-top:10px;"><b>Michale Jacs</b></h4>
+                  <p style="color:rgb(177, 172, 172);">Founder & Ceo</p>
+                </div>
+              </div></li></a>
+              <li><a href="javascript: void(0)"  class="a6" style="border-radius:0px;"><div class="media" id="men22">
+                <div class="media-left media-middle">
+                  <img src="images/men22.jpg" class="rounded-circle" style="width:50px;height:50px;border-radius:50%;background-size:100% auto;">
+                </div>
+                <div class="media-body" style="padding:6px;"> 
+                  <h4 class="media-heading" style="margin-top:10px;"><b>Robert Peteric</b></h4>
+                  <p style="color:rgb(177, 172, 172);">Founder & Ceo</p>
+                </div>
+              </div></li></a>
+              <li><a href="javascript: void(0)"  class="a6" style="border-radius:0px;"><div class="media" id="men33">
+                <div class="media-left media-middle">
+                  <img src="images/men33.jpg" class="rounded-circle" style="width:50px;height:50px;border-radius:50%;background-size:100% auto;">
+                </div>
+                <div class="media-body" style="padding:6px;"> 
+                  <h4 class="media-heading" style="margin-top:10px;"><b>Dreck Martin</b></h4>
+                  <p style="color:rgb(177, 172, 172);">Founder & Ceo</p>
+                </div>
+              </div></li></a>
+              <li><a href="javascript: void(0)" class="a6" style="border-radius:0px;"><div class="media" id="men44">
+                <div class="media-left media-middle">
+                  <img src="images/men44.jpg" class="rounded-circle" style="width:50px;height:50px;border-radius:50%;background-size:100% auto;">
+                </div>
+                <div class="media-body" style="padding:6px;"> 
+                  <h4 class="media-heading" style="margin-top:10px;"><b>Denny Peterson</b></h4>
+                  <p style="color:rgb(177, 172, 172);">Founder & Ceo</p>
+                </div>
+              </div></li></a>
+            </div>
+            <div class="divcc">
+              <div class="divcc1"  id="men1">
+                <div class="media"  style="padding:30px;">
+                  <div class="media-left media-middle">
+                    <img src="images/men1.PNG" class="rounded-circle" style="background-size:100% auto;">
+                  </div>
+                  <div class="media-body" style="padding:6px;"> 
+                    <h1 class="media-heading"><b>Michale Jacs</b></h1>
+                    <p style="color:rgb(177, 172, 172);font-size:20px;">Founder & CEO</p>
+                    <p style="color:rgb(105, 101, 101);font-size:19px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+                      incididunt ut labore et dolore magna aliqua.</p><p style="color:rgb(105, 101, 101);font-size:19px;">Ut enim ad minim veniam, quis nostrud 
+                        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                  </div>
+                  </div>
+                  </div>
+              <div class="divcc2" id="men2">
+              
+                <div class="media"  style="padding:30px;">
+                  <div class="media-left media-middle">
+                    <img src="images/men2.PNG" class="rounded-circle" style="background-size:100% auto;">
+                  </div>
+                  <div class="media-body" style="padding:6px;"> 
+                    <h1 class="media-heading"><b>Robert Peteric</b></h1>
+                    <p style="color:rgb(177, 172, 172);font-size:20px;">Founder & CEO</p>
+                    <p style="color:rgb(105, 101, 101);font-size:19px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+                      incididunt ut labore et dolore magna aliqua.</p><p style="color:rgb(105, 101, 101);font-size:19px;">Ut enim ad minim veniam, quis nostrud 
+                        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="divcc3"  id="men3">
+                <div class="media"  style="padding:30px;">
+                  <div class="media-left media-middle">
+                    <img src="images/men3.PNG" class="rounded-circle" style="background-size:100% auto;">
+                  </div>
+                  <div class="media-body" style="padding:6px;"> 
+                    <h1 class="media-heading"><b>Dreck Martin</b></h1>
+                    <p style="color:rgb(177, 172, 172);font-size:20px;">Founder & CEO</p>
+                    <p style="color:rgb(105, 101, 101);font-size:19px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+                      incididunt ut labore et dolore magna aliqua.</p><p style="color:rgb(105, 101, 101);font-size:19px;">Ut enim ad minim veniam, quis nostrud 
+                        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="divcc4" id="men4">
+                <div class="media" style="padding:30px;">
+                  <div class="media-left media-middle">
+                    <img src="images/men4.PNG" class="rounded-circle" style="background-size:100% auto;">
+                  </div>
+                  <div class="media-body" style="padding:6px;"> 
+                    <h1 class="media-heading"><b>Denny Peterson</b></h1>
+                    <p style="color:rgb(177, 172, 172);font-size:20px;">Founder & CEO</p>
+                    <p style="color:rgb(105, 101, 101);font-size:19px;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor 
+                      incididunt ut labore et dolore magna aliqua.</p><p style="color:rgb(105, 101, 101);font-size:19px;">Ut enim ad minim veniam, quis nostrud 
+                        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                  </div>
+                  </div>
+                  </div>
+                  </div>
+                  </div>
+                  </div>
+                  <!--7th CASE RESULT BOX------------------------------------------------------------------------>
+          <div class="container-fluid" id="caseresult" style="background-color:rgba(248, 246, 246, 0.993);margin-top:85px;height:100%;">
+            <div class="divhead"  >
+              <h5 style="color:rgb(177, 172, 172);font-weight: bold;letter-spacing: 0.125rem;">CASES THAT WE WIN</h5>
+              <h1><b>Case Results</b></h1>
+            </div>
+            <div class="container" style="margin-top:50px;">
+              <div class="col-sm-6">
+                <div class="container" style="background-color:white;width:100%;padding:35px;">
+                  <div style="float:left;font-size:30px;"><b>$</b></div>
+                  <div style="float:left;font-size:50px;"><b>476</b></div><br><br>
+                  <div style="float:left;font-size:20px;">million</div><br><br>
+                  <div style="background-color:rgba(230, 225, 225, 0.993);height:1px;"></div><br>
+                  <p class="myp1">Profi has secured a landmark MTBE settlement against some of the countrys 
+                    biggest oil companies, which have agreed to pay $476 million 
+                    in a suit involving the contamination of 153 public water systems nationally.</p><br>
+                    <a href="#" class="a4">LEARN MORE</a>
+                </div>
+                
+                </div>
+              <div class="col-sm-6">
+                <div class="container" style="background-color:white;width:100%;padding:35px;">
+                  <div style="float:left;font-size:30px;"><b>$</b></div>
+                  <div style="float:left;font-size:50px;"><b>476</b></div><br><br>
+                  <div style="float:left;font-size:20px;">million</div><br><br>
+                  <div style="background-color:rgba(230, 225, 225, 0.993);height:1px;"></div><br>
+                  <p class="myp1">Profi has secured a landmark MTBE settlement against some of the countrys 
+                    biggest oil companies, which have agreed to pay $476 million 
+                    in a suit involving the contamination of 153 public water systems nationally.</p><br>
+                    <a href="#" class="a4">LEARN MORE</a>
+                </div>
+                </div>
+                </div>
+                </div>
+              <!--8th TESTIMONIAL SLIDE BOX----------------------------------------------------------------->
+          <div class="container-fluid" id="testimonials"><br><br><br>
+          <h1  class="myh" style="text-align:center;color:white"><b>Testimonials</b></h1><br><br>
+          <div class="arrowdiv3" id="#right1"><span class="glyphicon glyphicon-triangle-right" style="color:white;"></span></div>
+          <div class="arrowdiv4" id="#left1"><span class="glyphicon glyphicon-triangle-left" style="color:white;"></span></div>
+          <div class="container" id="testdiv" style="width:3400px;position:absolute;">
+            <div class="col-sm-5" style="width:20%;">
+                <div class="container" style="width:100%;text-align:center;color:white;border:1px solid white"><br><br>
+                  <p class="myp3">Profi has secured a landmark MTBE settlement against some of the countrys 
+                    biggest oil companies, which have agreed to pay $476 million 
+                    in a suit involving the contamination of 153 public water systems nationally.Profi has secured a 
+                    landmark MTBE settlement against some of the country</p>
+                    <div class="media" style="margin:auto;">
+                      <img src="images/men11.jpg" class="rounded-circle" style="width:50px;height:50px;border-radius:50%;background-size:100% auto;">
+                      <p class="myp3"><b>Jhon Marcel</b></p>
+                      <h5 class="myp">CEO of company R</h5>
+                    </div>
+              </div>
+            </div>
+            <div class="col-sm-5" style="width:20%;">
+              <div class="container" style="width:100%;text-align:center;color:white;border:1px solid white"><br><br>
+                  <p class="myp3">Profi has secured a landmark MTBE settlement against some of the countrys 
+                    biggest oil companies, which have agreed to pay $476 million 
+                    in a suit involving the contamination of 153 public water systems nationally.Profi has secured a landmark
+                     MTBE settlement against some of the country</p>
+                     <div class="media" style="margin:auto;">
+                      <img src="images/men11.jpg" class="rounded-circle" style="width:50px;height:50px;border-radius:50%;background-size:100% auto;">
+                      <p class="myp3"><b>Jhon Marcel</b></p>
+                      <h5 class="myp">CEO of company R</h5>
+                    </div>
+              </div>
+              </div>
+            <div class="col-sm-5" style="width:20%;color:white;">  
+                <div class="container" style="width:100%;text-align:center;color:white;border:1px solid white"><br><br>
+                  <p class="myp3">Profi has secured a landmark MTBE settlement against some of the countrys 
+                    biggest oil companies, which have agreed to pay $476 million 
+                    in a suit involving the contamination of 153 public water systems nationally.Profi has secured a 
+                    landmark MTBE settlement against some of the country</p>
+                    <div class="media" style="margin:auto;">
+                      <img src="images/men11.jpg" class="rounded-circle" style="width:50px;height:50px;border-radius:50%;background-size:100% auto;">
+                      <p class="myp3"><b>Jhon Marcel</b></p>
+                      <h5 class="myp">CEO of company R</h5>
+                    </div>
+              </div>       
+              </div>
+            <div class="col-sm-5" style="width:20%;">  
+                <div class="container" style="width:100%;text-align:center;color:white;border:1px solid white"><br><br>
+                  <p class="myp3">Profi has secured a landmark MTBE settlement against some of the countrys 
+                    biggest oil companies, which have agreed to pay $476 million 
+                    in a suit involving the contamination of 153 public water systems nationally.Profi has secured a 
+                    landmark MTBE settlement against some of the country</p>
+                    <div class="media" style="margin:auto;">
+                      <img src="images/men11.jpg" class="rounded-circle" style="width:50px;height:50px;border-radius:50%;background-size:100% auto;">
+                      <p class="myp3"><b>Jhon Marcel</b></p>
+                      <h5 class="myp">CEO of company R</h5>
+                    </div>
+              </div>
+              </div>
+            <div class="col-sm-5" style="width:20%;"> 
+                <div class="container" style="width:100%;text-align:center;color:white;border:1px solid white"><br><br>
+                  <p class="myp3">Profi has secured a landmark MTBE settlement against some of the countrys 
+                    biggest oil companies, which have agreed to pay $476 million 
+                    in a suit involving the contamination of 153 public water systems nationally.Profi has secured a 
+                    landmark MTBE settlement against some of the country</p>
+                    <div class="media" style="margin:auto;">
+                      <img src="images/men11.jpg" class="rounded-circle" style="width:50px;height:50px;border-radius:50%;background-size:100% auto;">
+                      <p class="myp3"><b>Jhon Marcel</b></p>
+                      <h5 class="myp">CEO of company R</h5>
+                    </div>
+              </div>
+              </div>
+            
+          </div>
+          </div>
+
+          <!--9th CONTACT BOX---------------------------------------->
+          <div class="container" id="contacts" style="margin-top:80px;">
+            <div class="col-sm-8" style="height:530px;">
+              <h5 class="myh3" style="letter-spacing: 0.125rem;">WE ANSWER WITHIN 24 HOURS</h5><h1 class="myh4">Contact Us</h1>
+              <form class="form-inline">
+                <div class="form-group" style="margin-right:25px;">
+                  <label class="myp4">FIRST NAME</label><br>
+                  <input type="text" class="form-control" id="rr1" style="width:340px;">
+                </div>
+                <div class="form-group" >
+                  <label class="myp4">LAST NAME</label><br>
+                  <input type="text" class="form-control" id="rr1" style="width:340px;" >
+                </div><br><br>
+                <div class="form-group" style="margin-right:25px;">
+                  <label class="myp4">PHONE</label><br>
+                  <input type="text" class="form-control" id="rr1" style="width:340px;">
+                </div>
+                <div class="form-group" >
+                  <label class="myp4">EMAIL</label><br>
+                  <input type="text" class="form-control" id="rr1" style="width:340px;">
+                </div><br><br>
+                <div class="form-group" >
+                  <label class="myp4">MESSAGE</label><br>
+                  <textarea name ="message" class="form-control" id="rr" style="width:708px;height:100px;"></textarea>
+                </div><br><br>
+                <div class="checkbox">
+                  <label><input type="checkbox"> I've read and agree with the <a href="#" class="a5">Terms & Policy</a></label>
+                </div><br><br>
+                <div class="form-group">
+                  <a href="#"><div class="btn" id="divf">SEND MESSAGE</div></a>
+                </div>
+              </form>
+              </div>
+            <div class="col-sm-4" style="height:530px;">
+              <div class="col-sm-12" style="height:33.33%;padding-bottom:10px;text-align:center;">
+                <div class="container" style="background-color:rgba(248, 246, 246, 0.993);height:100%;width:100%;padding:35px;">
+                  <img src="images/address.PNG">
+                  <p class="myh3" style="letter-spacing: 0.125rem;">OUR ADDRESS</p>
+                  <p style="font-size:16px">Brooklyn, NY 11204. 9359<br>
+                    Hollow Lane. NY 11706.</p>
+                </div>
+                </div> 
+
+              <div class="col-sm-12" style="height:33.33%;padding-bottom:10px;text-align:center;">
+                <div class="container" style="background-color:rgba(248, 246, 246, 0.993);height:100%;width:100%;padding:35px;">
+                  <img src="images/phone.PNG">
+                  <p class="myh3" style="letter-spacing: 0.125rem;">MOBILE PHONE</p>
+                  <p style="font-size:16px">(917)494-4476</p>
+                </div>
+                </div>
+      
+              <div class="col-sm-12" style="height:33.33%;padding-bottom:10px;text-align:center;">
+                <div class="container" style="background-color:rgba(248, 246, 246, 0.993);height:100%;width:100%;padding:35px;  ">
+                  <img src="images/time.PNG">
+                  <p class="myh3" style="letter-spacing: 0.125rem;">WORKING HOURS</p>
+                  <p style="font-size:16px">11:00 AM-9:00 PM</p>
+                </div>
+                </div>
+                </div>
+                </div>
+            
+            
+            
+            
+          <!--</nav>-->
+    </body>
+</html>
+
+
+
+<!--try this fadein js code-->
+<!--document.addEventListener("DOMContentLoaded", function () {
+
+  const buttons = [
+    { btn: "men11", content: "men1" },
+    { btn: "men22", content: "men2" },
+    { btn: "men33", content: "men3" },
+    { btn: "men44", content: "men4" }
+  ];
+
+  const allContents = ["men1", "men2", "men3", "men4"];
+
+  buttons.forEach(item => {
+    document.getElementById(item.btn).addEventListener("click", function () {
+
+      allContents.forEach(id => {
+        fadeOut(document.getElementById(id));
+      });
+
+      fadeIn(document.getElementById(item.content));
+    });
+  });
+
+  function fadeIn(element) {
+    element.style.display = "block";
+    element.style.opacity = 0;
+
+    let opacity = 0;
+    let fade = setInterval(() => {
+      if (opacity >= 1) {
+        clearInterval(fade);
+      }
+      opacity += 0.05;
+      element.style.opacity = opacity;
+    }, 20);
+  }
+
+  function fadeOut(element) {
+    let opacity = 1;
+
+    let fade = setInterval(() => {
+      if (opacity <= 0) {
+        clearInterval(fade);
+        element.style.display = "none";
+      }
+      opacity -= 0.05;
+      element.style.opacity = opacity;
+    }, 20);
+  }
+
+});
+-->
